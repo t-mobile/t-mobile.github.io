@@ -1,0 +1,8 @@
+# Top-level build dependencies for the MkDocs site.
+# Regenerate the hash-locked requirements.txt with:
+#   uv pip compile requirements.in --python-version 3.13 --exclude-newer <YYYY-MM-DD> --generate-hashes -o requirements.txt
+mkdocs-material
+mkdocs-roamlinks-plugin
+mkdocs-git-revision-date-localized-plugin
+mkdocs-callouts
+pymdown-extensions
