@@ -3,10 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - master
+      - main
   pull_request:
     branches:
-      - master
+      - main
   workflow_dispatch:
 
 concurrency:
@@ -38,7 +38,7 @@ jobs:
       - name: Build
         run: mkdocs build --strict
 
-  # Pushes to master and manual runs: build and publish to the gh-pages branch
+  # Pushes to main and manual runs: build and publish to the gh-pages branch
   deploy:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
