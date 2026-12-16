@@ -18,7 +18,7 @@ This project is automatically deployed to GitHub Pages: [View Live](https://t-mo
 
 ## Contact
 
-For any questions or concerns, please contact our security team at [security@t-mobile.com](mailto:security@t-mobile.com).
+To report a vulnerability, please use our [Bugcrowd](https://bugcrowd.com/engagements/t-mobile) program.
 
 ---
 © 2025 [T-Mobile USA, Inc.](https://www.t-mobile.com/responsibility/legal/copyright) All rights reserved.
