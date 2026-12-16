@@ -1,11 +1,4 @@
-[data-md-color-scheme="default"] {
-    --md-primary-fg-color: #e20074;
-    --md-primary-fg-color--light: #ff1a8d;
-    --md-primary-fg-color--dark: #b30059;
-    --md-accent-fg-color: #e20074;
-    --md-accent-fg-color--transparent: #e2007410;
-}
-
+/* T-Mobile magenta for header, tabs and accents (light and dark) */
 :root {
     --md-primary-fg-color: #e20074;
     --md-primary-fg-color--light: #ff1a8d;
@@ -14,7 +7,22 @@
     --md-accent-fg-color--transparent: #e2007410;
 }
 
-.md-logo img {
-    width: auto;
-    height: auto;
+/* Dark mode: header stays magenta; links/accents use a lighter magenta
+   so body text links keep WCAG AA contrast (5.26:1 on the slate background) */
+[data-md-color-scheme="slate"] {
+    --md-typeset-a-color: #ff4da6;
+    --md-accent-fg-color: #ff4da6;
+    --md-accent-fg-color--transparent: #ff4da61a;
+}
+
+/* Header logo: Material caps it at 1.2rem; trim the button padding so the
+   logo can use 1.6rem, the most that fits the 2.4rem header */
+.md-header__button.md-logo {
+    padding: .2rem;
+    margin: .2rem .4rem;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+    height: 1.6rem;
 }
