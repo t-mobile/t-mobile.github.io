@@ -1,14 +1,33 @@
-site_name: Security Advisories Database
+site_name: T-Mobile Security Advisories
+site_url: https://t-mobile.github.io/
 site_description: Public vulnerability disclosures and security advisories
 site_author: T-Mobile USA, Inc.
 docs_dir: docs
+
+# Obsidian note templates live in docs/ for the vault but must not be published
+exclude_docs: |
+  _templates/
+
 theme:
   name: material
-  favicon: assets/icon.png
+  custom_dir: overrides
+  favicon: assets/favicon.png
   logo: assets/logo.png
   palette:
-    primary: custom
-    accent: custom
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
   features:
     - navigation.tabs
     - navigation.sections
@@ -29,7 +48,6 @@ plugins:
       type: date
       enable_creation_date: true
   - callouts
-  - mermaid2
 
 markdown_extensions:
   - pymdownx.highlight:
@@ -40,7 +58,7 @@ markdown_extensions:
       custom_fences:
         - name: mermaid
           class: mermaid
-          format: python/name:pymdownx.superfences.fence_code_format
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - admonition
   - pymdownx.details
   - attr_list
